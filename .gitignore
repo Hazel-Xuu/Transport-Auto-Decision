@@ -1,0 +1,22 @@
+# Real ERP data files — never commit these
+OneWeekOver*.xlsx
+ERP-*.xls
+ERP-*.xlsx
+*_transfer_v2.xlsx
+*_transfer_*.xlsx
+Transport suggestion.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.ipynb
+
+# Output directories
+output/
+cleaned/
+Answer/
+
+# macOS
+.DS_Store
